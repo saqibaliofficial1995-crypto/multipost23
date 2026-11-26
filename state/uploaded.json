@@ -1,4 +1,28 @@
 {
-  "items": {},
-  "history": []
+  "items": {
+    "1RoneB0m8JXOdCHAzOf5APWj1Giw2kSP-": {
+      "name": "5 Times Animals Outsmarted Predators - Jenny Lu.mp4",
+      "yt_id": "8RcZy80WD8k",
+      "yt_url": "https://youtu.be/8RcZy80WD8k",
+      "title": "Lion vs. Elephant: The Ultimate Showdown",
+      "topic": "Wildlife Encounter",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#nature"
+      ],
+      "drive_removal": "uploaded",
+      "uploaded_at": "2026-11-26T16:31:44.914786+00:00"
+    }
+  },
+  "history": [
+    {
+      "drive_id": "1RoneB0m8JXOdCHAzOf5APWj1Giw2kSP-",
+      "yt_id": "8RcZy80WD8k",
+      "title": "Lion vs. Elephant: The Ultimate Showdown",
+      "topic": "Wildlife Encounter",
+      "uploaded_at": "2026-11-26T16:31:44.914786+00:00"
+    }
+  ]
 }
