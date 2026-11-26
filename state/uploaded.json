@@ -14,6 +14,21 @@
       ],
       "drive_removal": "uploaded",
       "uploaded_at": "2026-11-26T16:31:44.914786+00:00"
+    },
+    "1YYjXbJhkhT9i6e3rYFD7Y73OGastAC4-": {
+      "name": "5 Smartest Dog Moments Caught on Camera #smartanimals #animals #shortvideo.mp4",
+      "yt_id": "m-AnP6sEeuE",
+      "yt_url": "https://youtu.be/m-AnP6sEeuE",
+      "title": "The gentlest guardian you will ever see #Shorts",
+      "topic": "Loyal family dog",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#doglover",
+        "#wholesome"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-26T16:34:08.478393+00:00"
     }
   },
   "history": [
@@ -23,6 +38,14 @@
       "title": "Lion vs. Elephant: The Ultimate Showdown",
       "topic": "Wildlife Encounter",
       "uploaded_at": "2026-11-26T16:31:44.914786+00:00"
+    },
+    {
+      "drive_id": "1YYjXbJhkhT9i6e3rYFD7Y73OGastAC4-",
+      "yt_id": "m-AnP6sEeuE",
+      "title": "The gentlest guardian you will ever see #Shorts",
+      "topic": "Loyal family dog",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-26T16:34:08.478393+00:00"
     }
   ]
 }
