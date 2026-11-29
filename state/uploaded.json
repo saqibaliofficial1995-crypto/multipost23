@@ -104,6 +104,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T22:38:56.906590+00:00"
+    },
+    "1YVrk-RZuGEO5f8PPYDNdadz6Ic-tFNoJ": {
+      "name": "5 Brave Birds That Stole Food #smartanimals #animals #shortvideo.mp4",
+      "yt_id": "pY9Hy4l8A6A",
+      "yt_url": "https://youtu.be/pY9Hy4l8A6A",
+      "title": "Smartest bird trick you will ever see! #Shorts",
+      "topic": "Smart animal tricks",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#smartbirds",
+        "#animaltricks"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-29T13:46:59.558367+00:00"
     }
   },
   "history": [
@@ -161,6 +176,14 @@
       "topic": "animal friendships",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T22:38:56.906590+00:00"
+    },
+    {
+      "drive_id": "1YVrk-RZuGEO5f8PPYDNdadz6Ic-tFNoJ",
+      "yt_id": "pY9Hy4l8A6A",
+      "title": "Smartest bird trick you will ever see! #Shorts",
+      "topic": "Smart animal tricks",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-29T13:46:59.558367+00:00"
     }
   ]
 }
