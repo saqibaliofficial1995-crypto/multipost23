@@ -134,6 +134,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-29T22:54:11.700939+00:00"
+    },
+    "1OUl4SAaeixYGNFyOOof6FEqWhTR2x2E_": {
+      "name": "5 Animals That Play Hide and Seek #smartanimals #animals #shortvideo.mp4",
+      "yt_id": "lxww5NtjxBg",
+      "yt_url": "https://youtu.be/lxww5NtjxBg",
+      "title": "How animals vanish before your eyes #Shorts",
+      "topic": "animal camouflage",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#nature",
+        "#camouflage"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-30T16:10:15.097904+00:00"
     }
   },
   "history": [
@@ -207,6 +222,14 @@
       "topic": "Cute Animals",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-29T22:54:11.700939+00:00"
+    },
+    {
+      "drive_id": "1OUl4SAaeixYGNFyOOof6FEqWhTR2x2E_",
+      "yt_id": "lxww5NtjxBg",
+      "title": "How animals vanish before your eyes #Shorts",
+      "topic": "animal camouflage",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-30T16:10:15.097904+00:00"
     }
   ]
 }
