@@ -164,6 +164,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-01T07:17:30.444747+00:00"
+    },
+    "10ps2IylqNPJwVApxqplBRu_jPZ8yK16q": {
+      "name": "5 Animals That Are Great Dancers #smartanimals #animals #shortvideo.mp4",
+      "yt_id": "LMuSaH1NoCo",
+      "yt_url": "https://youtu.be/LMuSaH1NoCo",
+      "title": "Wait for the final bird reveal! #Shorts",
+      "topic": "Wildlife close-ups",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#nature",
+        "#animals"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-02T08:15:49.368526+00:00"
     }
   },
   "history": [
@@ -253,6 +268,14 @@
       "topic": "exotic animals",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-01T07:17:30.444747+00:00"
+    },
+    {
+      "drive_id": "10ps2IylqNPJwVApxqplBRu_jPZ8yK16q",
+      "yt_id": "LMuSaH1NoCo",
+      "title": "Wait for the final bird reveal! #Shorts",
+      "topic": "Wildlife close-ups",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-02T08:15:49.368526+00:00"
     }
   ]
 }
