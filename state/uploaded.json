@@ -179,6 +179,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-02T08:15:49.368526+00:00"
+    },
+    "1lewC8g4vYWCUli5ji3UIZGiluGIyzdVE": {
+      "name": "5 Animals That Are Masters of Disguise #smartanimals #animals #shortvideo.mp4",
+      "yt_id": "e3G4HtbOG7Q",
+      "yt_url": "https://youtu.be/e3G4HtbOG7Q",
+      "title": "Nature's ultimate disguise is unreal #Shorts",
+      "topic": "animal camouflage",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#nature",
+        "#wildlife"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-03T12:53:49.330426+00:00"
     }
   },
   "history": [
@@ -276,6 +291,14 @@
       "topic": "Wildlife close-ups",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-02T08:15:49.368526+00:00"
+    },
+    {
+      "drive_id": "1lewC8g4vYWCUli5ji3UIZGiluGIyzdVE",
+      "yt_id": "e3G4HtbOG7Q",
+      "title": "Nature's ultimate disguise is unreal #Shorts",
+      "topic": "animal camouflage",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-03T12:53:49.330426+00:00"
     }
   ]
 }
