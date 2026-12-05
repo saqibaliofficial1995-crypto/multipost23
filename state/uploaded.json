@@ -239,6 +239,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T13:45:28.715390+00:00"
+    },
+    "1dsIsXQiT8EP7yC42fJjVkaNvj6uAgfv1": {
+      "name": "5 Animals That Are Smarter Than You Think #smartanimals #animals #shortvideo.mp4",
+      "yt_id": "7rUeGAhKHJg",
+      "yt_url": "https://youtu.be/7rUeGAhKHJg",
+      "title": "Animals doing things you never expected! #Shorts",
+      "topic": "animal interactions",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#animals",
+        "#cute"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T22:51:25.595403+00:00"
     }
   },
   "history": [
@@ -368,6 +383,14 @@
       "topic": "Wildlife agility",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T13:45:28.715390+00:00"
+    },
+    {
+      "drive_id": "1dsIsXQiT8EP7yC42fJjVkaNvj6uAgfv1",
+      "yt_id": "7rUeGAhKHJg",
+      "title": "Animals doing things you never expected! #Shorts",
+      "topic": "animal interactions",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T22:51:25.595403+00:00"
     }
   ]
 }
