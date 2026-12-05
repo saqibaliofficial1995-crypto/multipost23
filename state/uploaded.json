@@ -224,6 +224,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T19:27:44.300729+00:00"
+    },
+    "1YZ-uqvTAp-zEpE0vdUWFDC3oFAi8u2Pu": {
+      "name": "5 Animals That Are Great Climbers #smartanimals #animals #shortvideo.mp4",
+      "yt_id": "sj2IpxGMUDE",
+      "yt_url": "https://youtu.be/sj2IpxGMUDE",
+      "title": "Animals that make you hold your breath! #Shorts",
+      "topic": "Wildlife agility",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#nature"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T13:45:28.715390+00:00"
     }
   },
   "history": [
@@ -345,6 +360,14 @@
       "topic": "Animal Engineering",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T19:27:44.300729+00:00"
+    },
+    {
+      "drive_id": "1YZ-uqvTAp-zEpE0vdUWFDC3oFAi8u2Pu",
+      "yt_id": "sj2IpxGMUDE",
+      "title": "Animals that make you hold your breath! #Shorts",
+      "topic": "Wildlife agility",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T13:45:28.715390+00:00"
     }
   ]
 }
