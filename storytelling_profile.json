@@ -14,5 +14,30 @@
   "watermark": "@jennylu",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a lively, fascinated, clear woman narrator's voice with viral wildlife Shorts enthusiasm:"
+  "style": "Read aloud in a lively, fascinated, clear woman narrator's voice with viral wildlife Shorts enthusiasm:",
+  "visual": {
+    "style_label": "Nature Doc Phrase \u2022 Liberation Sans Aqua (Lower)",
+    "caption_mode": "cinematic_phrase",
+    "font_name": "Liberation Sans",
+    "font_size": 50,
+    "primary_color": "&H00FFFFFF&",
+    "highlight_color": "&H00FFEA00&",
+    "outline_color": "&H001A1000&",
+    "bold": true,
+    "italic": false,
+    "border_style": 1,
+    "outline": 4,
+    "shadow": 3,
+    "alignment": 2,
+    "margin_v": 350,
+    "margin_lr": 90,
+    "text_case": "title",
+    "words_per_chunk": 4,
+    "max_chars": 28,
+    "watermark": "Jenny Lu",
+    "wm_align": 9,
+    "wm_margin_v": 125,
+    "wm_margin_lr": 55,
+    "wm_size": 28
+  }
 }
