@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "channel_num": 23,
+  "name": "Jenny Lu",
+  "niche": "Incredible Animal Jumps & Wildlife",
+  "voice": "Pulcherrima",
+  "gender": "Female",
+  "pitch": 1.01,
+  "tempo": 1.06,
+  "studio_eq": true,
+  "color": "&H00FFEA00&",
+  "color_name": "Aqua Blue",
+  "font_size": 60,
+  "watermark": "@jennylu",
+  "original_audio_volume": 0.16,
+  "voiceover_volume": 1.28,
+  "style": "Read aloud in a lively, fascinated, clear woman narrator's voice with viral wildlife Shorts enthusiasm:"
+}
